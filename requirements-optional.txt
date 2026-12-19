@@ -1,0 +1,4 @@
+-r requirements.txt
+jupyter>=1.0
+plotly>=5
+geopandas>=0.14

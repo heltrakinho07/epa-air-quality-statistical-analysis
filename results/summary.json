@@ -1,0 +1,84 @@
+{
+  "observations": 260,
+  "jurisdictions": 52,
+  "dates": [
+    "2018-01-01"
+  ],
+  "missing_site_names": 3,
+  "duplicate_rows_excluding_index": 0,
+  "aqi": {
+    "count": 260,
+    "mean": 6.757692307692308,
+    "median": 5.0,
+    "mode": [
+      2.0
+    ],
+    "std_sample": 7.061706678820724,
+    "variance_sample": 49.86770121770122,
+    "min": 0.0,
+    "q1": 2.0,
+    "q3": 9.0,
+    "max": 50.0,
+    "iqr": 7.0,
+    "range": 50.0,
+    "skewness_adjusted": 2.6861057893689217
+  },
+  "log1p_aqi": {
+    "count": 260,
+    "mean": 1.7669210929985582,
+    "median": 1.791759469228055,
+    "mode": [
+      1.0986122886681098
+    ],
+    "std_sample": 0.7147155520223721,
+    "variance_sample": 0.5108183203026442,
+    "min": 0.0,
+    "q1": 1.0986122886681098,
+    "q3": 2.302585092994046,
+    "max": 3.9318256327243257,
+    "iqr": 1.2039728043259361,
+    "range": 3.9318256327243257,
+    "skewness_adjusted": 0.532808126772702
+  },
+  "arithmetic_mean_ppm": {
+    "count": 260,
+    "mean": 0.40316890769230773,
+    "median": 0.2763155,
+    "mode": [
+      0.2
+    ],
+    "std_sample": 0.3179017834023352,
+    "variance_sample": 0.10106154389038527,
+    "min": 0.0,
+    "q1": 0.2,
+    "q3": 0.5160085000000001,
+    "max": 1.921053,
+    "iqr": 0.3160085000000001,
+    "range": 1.921053,
+    "skewness_adjusted": 1.8455384415890679
+  },
+  "log1p_max_abs_error": 4.440892098500626e-16,
+  "iqr_screen": {
+    "lower": -8.5,
+    "upper": 19.5,
+    "flagged": 14,
+    "flagged_pct": 5.384615384615385,
+    "retained": 246,
+    "mean_without_flagged": 5.5
+  },
+  "aqi_0_50": 260,
+  "aqi_above_100": 0,
+  "pearson_aqi_concentration": 0.9598091435397519,
+  "spearman_aqi_concentration": 0.951386077010447,
+  "max_aqi_location": {
+    "jurisdiction": "Arizona",
+    "county": "Maricopa",
+    "city": "Phoenix"
+  },
+  "largest_sample_jurisdiction": "California",
+  "largest_sample_count": 66,
+  "input_sha256": {
+    "raw": "f5baa8aa61bab72a1000dba87d18856cd18d362e947b7eaa8dc065c2f0773726",
+    "transformed": "a583d329d4ef6b6ed389217a4e2a206b2001cd642d96b68ec4f02d8aab7881ec"
+  }
+}
